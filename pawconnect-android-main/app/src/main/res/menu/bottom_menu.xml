@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/ic_home_svg"/>
+    <item
+        android:id="@+id/feed"
+        android:title="Posts"
+        android:icon="@drawable/ic_feed_svg"/>
+    <item
+        android:id="@+id/chat"
+        android:title="Chat"
+        android:icon="@drawable/ic_chat_svg"/>
+    <item
+        android:id="@+id/market"
+        android:title="Market"
+        android:icon="@drawable/ic_market_svg"/>
+    <item
+        android:id="@+id/profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_profile_svg"/>
+</menu>

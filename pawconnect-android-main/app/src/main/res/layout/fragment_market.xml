@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paw_bg"
+    tools:context="com.namah.fragments.FragmentMarket">
+
+    <!-- 1. Search and Filter Bar -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/paw_card_bg"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:alpha="0.5"
+                android:src="@android:drawable/ic_menu_search"
+                app:tint="@color/paw_text_secondary" />
+
+            <EditText
+                android:id="@+id/etSearchMarket"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="Search for food, toys, pets..."
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:textColor="@color/paw_text_primary"
+                android:textColorHint="@color/paw_text_secondary"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/btnMarketChats"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/ic_chat_svg"
+                app:tint="@color/paw_primary" />
+
+            <ImageView
+                android:id="@+id/btnWishlist"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_heart_fill_svg" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- 2. Quick Categories (Horizontal Chips) -->
+    <HorizontalScrollView
+        android:id="@+id/scrollCategories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@id/cardSearch">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupCategories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAll"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="All"
+                android:checked="true"
+                app:chipBackgroundColor="@color/white"
+                app:chipCornerRadius="12dp"
+                app:chipStrokeColor="@color/paw_divider"
+                android:textColor="@color/paw_text_primary" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipFood"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Food"
+                android:textColor="@color/paw_text_primary"
+                app:chipBackgroundColor="@color/white"
+                app:chipCornerRadius="12dp"
+                app:chipStrokeColor="@color/paw_divider" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAccessories"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Accessories"
+                android:textColor="@color/paw_text_primary"
+                app:chipBackgroundColor="@color/white"
+                app:chipCornerRadius="12dp"
+                app:chipStrokeColor="@color/paw_divider" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipDonate"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Donate"
+                android:textColor="@color/paw_text_primary"
+                app:chipBackgroundColor="@color/white"
+                app:chipCornerRadius="12dp"
+                app:chipStrokeColor="@color/paw_divider" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAdoption"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Adoption"
+                android:textColor="@color/paw_text_primary"
+                app:chipBackgroundColor="@color/white"
+                app:chipCornerRadius="12dp"
+                app:chipStrokeColor="@color/paw_divider" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <!-- 3. Listings Grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMarketListings"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="8dp"
+        android:paddingBottom="100dp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/scrollCategories"
+        app:spanCount="2"
+        tools:listitem="@layout/item_marketplace_grid" />
+
+    <!-- 4. "Sell/Donate" FAB -->
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabSell"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:text="Sell / Donate"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/paw_secondary"
+        app:icon="@android:drawable/ic_input_add"
+        app:iconTint="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

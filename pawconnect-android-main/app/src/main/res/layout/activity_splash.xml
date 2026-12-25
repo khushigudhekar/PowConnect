@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paw_bg"
+    tools:context=".SplashActivity">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/ivVacuum"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_splash"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- App Name -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="100dp"
+        android:text="Paw Pulse"
+        android:textColor="@color/paw_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Headline -->
+
+    <ImageView
+        android:id="@+id/btnLang"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="end|top"
+        android:layout_margin="16dp"
+        android:layout_marginBottom="44dp"
+        android:contentDescription="language"
+        android:src="@drawable/pngwing"
+        app:layout_constraintBottom_toTopOf="@+id/tvAppName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.956"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        tools:ignore="MissingConstraints" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvHeadline"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="40dp"
+        android:text="A Paw-sitve Impact on Every Soul."
+        android:textColor="@color/paw_orange"
+        android:textSize="55sp"
+        android:lineSpacingExtra="8dp"
+        android:fontFamily="@font/moniqa_black_paragraph"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/welcomeSliderL"/>
+
+    <!-- Bottom Controls Container -->
+    <FrameLayout
+        android:id="@+id/welcomeSliderL"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="64dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Background Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardCornerRadius="40dp"
+            app:cardElevation="0dp">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/paw_primary" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Slide to Start Button -->
+        <com.ncorti.slidetoact.SlideToActView
+            android:id="@+id/welcomeSlider"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:outer_color="@android:color/transparent"
+            app:inner_color="@color/white"
+            app:slider_icon_color="@color/paw_primary"
+            app:text="Get Started  >>>"
+            app:text_color="@color/white"
+            app:text_size="18sp"
+            app:slider_height="80dp"
+            app:area_margin="4dp" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

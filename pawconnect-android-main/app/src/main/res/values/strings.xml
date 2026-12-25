@@ -1,0 +1,770 @@
+<resources>
+    <string name="app_name">Paw Pulse</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- English -->
+    <string name="en_error_user_data_missing">Error: User data missing</string>
+    <string name="en_auth_error">Authentication error</string>
+
+    <!-- Hindi -->
+    <string name="hi_error_user_data_missing">त्रुटि: उपयोगकर्ता डेटा उपलब्ध नहीं है</string>
+    <string name="hi_auth_error">प्रमाणीकरण त्रुटि</string>
+
+    <!-- Marathi -->
+    <string name="mr_error_user_data_missing">त्रुटी: वापरकर्त्याची माहिती उपलब्ध नाही</string>
+    <string name="mr_auth_error">प्रमाणीकरण त्रुटी</string>
+    <!-- swipe -->
+    <string name="en_swipe_continue">Swipe to continue</string>
+    <string name="hi_swipe_continue">जारी रखने के लिए स्वाइप करें</string>
+    <string name="mr_swipe_continue">पुढे जाण्यासाठी स्वाइप करा</string>
+
+    <!-- language names -->
+    <string name="en_lang_english">English</string>
+    <string name="hi_lang_english">अंग्रेज़ी</string>
+    <string name="mr_lang_english">इंग्रजी</string>
+
+    <string name="en_lang_hindi">Hindi</string>
+    <string name="hi_lang_hindi">हिंदी</string>
+    <string name="mr_lang_hindi">हिंदी</string>
+
+    <string name="en_lang_marathi">Marathi</string>
+    <string name="hi_lang_marathi">मराठी</string>
+    <string name="mr_lang_marathi">मराठी</string>
+
+    <string name="en_select_language">Select Language</string>
+    <string name="hi_select_language">भाषा चुनें</string>
+    <string name="mr_select_language">भाषा निवडा</string>
+
+    <!-- Bottom Menu -->
+    <string name="en_home">Home</string>
+    <string name="hi_home">होम</string>
+    <string name="mr_home">होम</string>
+
+    <string name="en_feed">Feed</string>
+    <string name="hi_feed">फ़ीड</string>
+    <string name="mr_feed">फीड</string>
+
+    <string name="en_chat">Chat</string>
+    <string name="hi_chat">चैट</string>
+    <string name="mr_chat">चॅट</string>
+
+    <string name="en_market">Market</string>
+    <string name="hi_market">मार्केट</string>
+    <string name="mr_market">मार्केट</string>
+
+    <string name="en_profile">Profile</string>
+    <string name="hi_profile">प्रोफ़ाइल</string>
+    <string name="mr_profile">प्रोफाईल</string>
+
+    <!-- Login Screen -->
+    <string name="en_login_title">Log in</string>
+    <string name="hi_login_title">लॉग इन करें</string>
+    <string name="mr_login_title">लॉग इन करा</string>
+
+    <string name="en_login_terms">By logging in, you agree to our Terms of Use.</string>
+    <string name="hi_login_terms">लॉग इन करके, आप हमारी उपयोग की शर्तों से सहमत होते हैं।</string>
+    <string name="mr_login_terms">लॉग इन करून, तुम्ही आमच्या वापराच्या अटींशी सहमत आहात.</string>
+
+    <string name="en_email">Email</string>
+    <string name="hi_email">ईमेल</string>
+    <string name="mr_email">ईमेल</string>
+
+    <string name="en_hint_email">Your email</string>
+    <string name="hi_hint_email">आपका ईमेल</string>
+    <string name="mr_hint_email">तुमचा ईमेल</string>
+
+    <string name="en_password">Password</string>
+    <string name="hi_password">पासवर्ड</string>
+    <string name="mr_password">पासवर्ड</string>
+
+    <string name="en_hint_password">Your password</string>
+    <string name="hi_hint_password">आपका पासवर्ड</string>
+    <string name="mr_hint_password">तुमचा पासवर्ड</string>
+
+    <string name="en_forgot_password">Forgot Password?</string>
+    <string name="hi_forgot_password">पासवर्ड भूल गए?</string>
+    <string name="mr_forgot_password">पासवर्ड विसरलात?</string>
+
+    <string name="en_login_msg">We will send you an e-mail with a verification code.</string>
+    <string name="hi_login_msg">हम आपको एक सत्यापन कोड के साथ एक ई-मेल भेजेंगे।</string>
+    <string name="mr_login_msg">आम्ही तुम्हाला पडताळणी कोडसह ईमेल पाठवू.</string>
+
+    <string name="en_login_btn">Login</string>
+    <string name="hi_login_btn">लॉगिन</string>
+    <string name="mr_login_btn">लॉगिन</string>
+
+    <string name="en_no_account">Don\u0027t have an account?  Sign Up</string>
+    <string name="hi_no_account">क्या आपका अकाउंट नहीं है? साइन अप करें</string>
+    <string name="mr_no_account">तुमचे खाते नाही का? साइन अप करा</string>
+
+    <string name="en_privacy_policy">For more information, please see our Privacy policy.</string>
+    <string name="hi_privacy_policy">अधिक जानकारी के लिए, कृपया हमारी गोपनीयता नीति देखें।</string>
+    <string name="mr_privacy_policy">अधिक माहितीसाठी, कृपया आमचे गोपनीयता धोरण पहा.</string>
+
+    <!-- Signup Screen -->
+    <string name="en_signup_title">Sign Up</string>
+    <string name="hi_signup_title">साइन अप करें</string>
+    <string name="mr_signup_title">साइन अप करा</string>
+
+    <string name="en_full_name">Full Name</string>
+    <string name="hi_full_name">पूरा नाम</string>
+    <string name="mr_full_name">पूर्ण नाव</string>
+
+    <string name="en_hint_full_name">Your full name</string>
+    <string name="hi_hint_full_name">आपका पूरा नाम</string>
+    <string name="mr_hint_full_name">तुमचे पूर्ण नाव</string>
+
+    <string name="en_username">Username</string>
+    <string name="hi_username">उपयोगकर्ता नाम</string>
+    <string name="mr_username">वापरकर्ता नाव</string>
+
+    <string name="en_hint_username">Choose a username</string>
+    <string name="hi_hint_username">उपयोगकर्ता नाम चुनें</string>
+    <string name="mr_hint_username">वापरकर्ता नाव निवडा</string>
+
+    <string name="en_signup_btn">Sign Up</string>
+    <string name="hi_signup_btn">साइन अप करें</string>
+    <string name="mr_signup_btn">साइन अप करा</string>
+
+    <string name="en_already_account">Already have an account?  Log In</string>
+    <string name="hi_already_account">पहले से ही एक खाता है? लॉग इन करें</string>
+    <string name="mr_already_account">आधीच खाते आहे? लॉग इन करा</string>
+
+    <!-- Role -->
+    <string name="en_role_pet_owner">Pet Owner</string>
+    <string name="hi_role_pet_owner">पालतू पशु मालिक</string>
+    <string name="mr_role_pet_owner">पाळीव प्राण्यांचे मालक</string>
+
+    <string name="en_role_vet">Veterinary</string>
+    <string name="hi_role_vet">पशु चिकित्सक</string>
+    <string name="mr_role_vet">पशुवैद्यकीय</string>
+
+    <!-- Verify Screen -->
+    <string name="en_verify_title">Verify Code</string>
+    <string name="hi_verify_title">कोड सत्यापित करें</string>
+    <string name="mr_verify_title">कोड सत्यापित करा</string>
+
+    <string name="en_verify_subtitle">Please enter the 6-digit code sent to your email to verify your account.</string>
+    <string name="hi_verify_subtitle">अपना खाता सत्यापित करने के लिए कृपया अपने ईमेल पर भेजा गया 6-अंकीय कोड दर्ज करें।</string>
+    <string name="mr_verify_subtitle">तुमचे खाते सत्यापित करण्यासाठी कृपया तुमच्या ईमेलवर पाठवलेला ६-अंकी कोड प्रविष्ट करा.</string>
+
+    <string name="en_verify_btn">Verify</string>
+    <string name="hi_verify_btn">सत्यापित करें</string>
+    <string name="mr_verify_btn">सत्यापित करा</string>
+
+    <string name="en_didnt_receive">Didn\u0027t receive the code? </string>
+    <string name="hi_didnt_receive">कोड नहीं मिला? </string>
+    <string name="mr_didnt_receive">कोड प्राप्त झाला नाही? </string>
+
+    <string name="en_resend">Resend</string>
+    <string name="hi_resend">पुन: भेजें</string>
+    <string name="mr_resend">पुन्हा पाठवा</string>
+
+    <!-- Edit Profile Screen -->
+    <string name="en_edit_profile">Edit Profile</string>
+    <string name="hi_edit_profile">प्रोफ़ाइल संपादित करें</string>
+    <string name="mr_edit_profile">प्रोफाईल संपादित करा</string>
+
+    <string name="en_bio">Bio</string>
+    <string name="hi_bio">बायो</string>
+    <string name="mr_bio">बायो</string>
+
+    <string name="en_location">Location</string>
+    <string name="hi_location">स्थान</string>
+    <string name="mr_location">स्थान</string>
+
+    <string name="en_save">Save</string>
+    <string name="hi_save">सहेजें</string>
+    <string name="mr_save">जतन करा</string>
+
+    <string name="en_profile_updated">Profile updated</string>
+    <string name="hi_profile_updated">प्रोफ़ाइल अपडेट हो गई</string>
+    <string name="mr_profile_updated">प्रोफाईल अपडेट झाली</string>
+
+    <string name="en_upload_failed_msg">Upload failed</string>
+    <string name="hi_upload_failed_msg">अपलोड विफल रहा</string>
+    <string name="mr_upload_failed_msg">अपलोड अयशस्वी</string>
+
+    <!-- Home Fragment -->
+    <string name="en_greeting">Hello</string>
+    <string name="hi_greeting">नमस्ते</string>
+    <string name="mr_greeting">नमस्कार</string>
+
+    <string name="en_home_subtitle">Let\u0027s check how are your pets today</string>
+    <string name="hi_home_subtitle">चलिए देखते हैं आज आपके पेट्स कैसे हैं</string>
+    <string name="mr_home_subtitle">आज तुमचे पाळीव प्राणी कसे आहेत ते पाहूया</string>
+
+    <string name="en_bite_emergency">BITE EMERGENCY?</string>
+    <string name="hi_bite_emergency">काटने की आपात स्थिति?</string>
+    <string name="mr_bite_emergency">चावल्याची आणीबाणी?</string>
+
+    <string name="en_first_aid_tap">Tap for immediate First-Aid</string>
+    <string name="hi_first_aid_tap">तुरंत प्राथमिक उपचार के लिए टैप करें</string>
+    <string name="mr_first_aid_tap">त्वरीत प्रथमोपचारासाठी टॅप करा</string>
+
+    <string name="en_sos">SOS</string>
+    <string name="hi_sos">एसओएस</string>
+    <string name="mr_sos">एसओएस</string>
+
+    <string name="en_hungry_meter">Hungry Meter</string>
+    <string name="hi_hungry_meter">हंग्री मीटर</string>
+    <string name="mr_hungry_meter">भूक मीटर</string>
+
+    <string name="en_next_meal">Next: %s</string>
+    <string name="hi_next_meal">अगला: %s</string>
+    <string name="mr_next_meal">पुढील: %s</string>
+
+    <string name="en_all_meals_done">All meals done 🍽️</string>
+    <string name="hi_all_meals_done">सभी भोजन हो गए 🍽️</string>
+    <string name="mr_all_meals_done">सर्व जेवण झाले 🍽️</string>
+
+    <string name="en_no_schedule">No schedule</string>
+    <string name="hi_no_schedule">कोई शेड्यूल नहीं</string>
+    <string name="mr_no_schedule">वेळापत्रक नाही</string>
+
+    <string name="en_health">Health</string>
+    <string name="hi_health">स्वास्थ्य</string>
+    <string name="mr_health">आरोग्य</string>
+
+    <string name="en_no_vaccine_data">No vaccine data</string>
+    <string name="hi_no_vaccine_data">कोई वैक्सीन डेटा नहीं</string>
+    <string name="mr_no_vaccine_data">लसीकरण माहिती नाही</string>
+
+    <string name="en_vet_visit">Vet Visit</string>
+    <string name="hi_vet_visit">पशु चिकित्सक मुलाकात</string>
+    <string name="mr_vet_visit">पशुवैद्यक भेट</string>
+
+    <string name="en_no_visits_scheduled">No visits scheduled</string>
+    <string name="hi_no_visits_scheduled">कोई मुलाकात निर्धारित नहीं</string>
+    <string name="mr_no_visits_scheduled">कोणतीही भेट नियोजित नाही</string>
+
+    <string name="en_view_buddy_journey">View Buddy\u0027s journey 🐾</string>
+    <string name="hi_view_buddy_journey">बडी की यात्रा देखें 🐾</string>
+    <string name="mr_view_buddy_journey">बडीचा प्रवास पहा 🐾</string>
+
+    <string name="en_select_pet_first">Select pet first</string>
+    <string name="hi_select_pet_first">पहले पालतू जानवर चुनें</string>
+    <string name="mr_select_pet_first">प्रथम पाळीव प्राणी निवडा</string>
+
+    <!-- Growth Timeline -->
+    <string name="en_growth_timeline">Growth Timeline</string>
+    <string name="hi_growth_timeline">ग्रोथ टाइमलाइन</string>
+    <string name="mr_growth_timeline">ग्रोथ टाइमलाइन</string>
+
+    <string name="en_capture_memory">Capture Memory</string>
+    <string name="hi_capture_memory">यादें संजोएं</string>
+    <string name="mr_capture_memory">आठवणी जपा</string>
+
+    <string name="en_tap_select_photo">Tap to select photo</string>
+    <string name="hi_tap_select_photo">फोटो चुनने के लिए टैप करें</string>
+    <string name="mr_tap_select_photo">फोटो निवडण्यासाठी टॅप करा</string>
+
+    <string name="en_pet_age_hint">Pet\u0027s Age (e.g. 6 Months)</string>
+    <string name="hi_pet_age_hint">पालतू जानवर की उम्र (जैसे 6 महीने)</string>
+    <string name="mr_pet_age_hint">पाळीव प्राण्याचे वय (उदा. ६ महिने)</string>
+
+    <string name="en_memory_date_hint">Date (e.g. 15 Jan 2024)</string>
+    <string name="hi_memory_date_hint">तारीख (जैसे 15 जनवरी 2024)</string>
+    <string name="mr_memory_date_hint">तारीख (उदा. १५ जाने २०२४)</string>
+
+    <string name="en_description">Description</string>
+    <string name="hi_description">विवरण</string>
+    <string name="mr_description">वर्णन</string>
+
+    <string name="en_add_to_timeline">Add to Timeline</string>
+    <string name="hi_add_to_timeline">टाइमलाइन में जोड़ें</string>
+    <string name="mr_add_to_timeline">टाइमलाइनमध्ये जोडा</string>
+
+    <string name="en_fill_all_image">Fill all + image</string>
+    <string name="hi_fill_all_image">सभी फ़ील्ड भरें + इमेज</string>
+    <string name="mr_fill_all_image">सर्व भरा + इमेज</string>
+
+    <!-- Vet Appointments -->
+    <string name="en_vet_appointments">Vet Appointments</string>
+    <string name="hi_vet_appointments">पशु चिकित्सक नियुक्तियां</string>
+    <string name="mr_vet_appointments">पशुवैद्यकीय भेटी</string>
+
+    <string name="en_next_visit">Next Visit</string>
+    <string name="hi_next_visit">अगली मुलाकात</string>
+    <string name="mr_next_visit">पुढील भेट</string>
+
+    <string name="en_no_visit">No visit</string>
+    <string name="hi_no_visit">कोई मुलाकात नहीं</string>
+    <string name="mr_no_visit">भेट नाही</string>
+
+    <string name="en_book_appointment">Book Appointment</string>
+    <string name="hi_book_appointment">अपॉइंटमेंट बुक करें</string>
+    <string name="mr_book_appointment">अपॉइंटमेंट बुक करा</string>
+
+    <string name="en_doctor_name">Doctor Name</string>
+    <string name="hi_doctor_name">डॉक्टर का नाम</string>
+    <string name="mr_doctor_name">डॉक्टरांचे नाव</string>
+
+    <string name="en_reason">Reason</string>
+    <string name="hi_reason">कारण</string>
+    <string name="mr_reason">कारण</string>
+
+    <string name="en_confirm">Confirm</string>
+    <string name="hi_confirm">पुष्टि करें</string>
+    <string name="mr_confirm">पुष्टी करा</string>
+
+    <string name="en_fill_required">Fill required</string>
+    <string name="hi_fill_required">आवश्यक फ़ील्ड भरें</string>
+    <string name="mr_fill_required">आवश्यक भरा</string>
+
+    <string name="en_deleted">Deleted</string>
+    <string name="hi_deleted">हटा दिया गया</string>
+    <string name="mr_deleted">हटवले</string>
+
+    <!-- Add Pet Screen -->
+    <string name="en_new_pet_profile">New Pet Profile</string>
+    <string name="hi_new_pet_profile">नया पेट प्रोफाइल</string>
+    <string name="mr_new_pet_profile">नवीन पेट प्रोफाईल</string>
+
+    <string name="en_basic_information">Basic Information</string>
+    <string name="hi_basic_information">बुनियादी जानकारी</string>
+    <string name="mr_basic_information">मूलभूत माहिती</string>
+
+    <string name="en_pet_name">Pet Name</string>
+    <string name="hi_pet_name">पालतू जानवर का नाम</string>
+    <string name="mr_pet_name">पाळीव प्राण्याचे नाव</string>
+
+    <string name="en_pet_type_hint">Type (e.g. Dog)</string>
+    <string name="hi_pet_type_hint">प्रकार (जैसे कुत्ता)</string>
+    <string name="mr_pet_type_hint">प्रकार (उदा. कुत्रा)</string>
+
+    <string name="en_age_years_hint">Age (Years)</string>
+    <string name="hi_age_years_hint">उम्र (वर्ष)</string>
+    <string name="mr_age_years_hint">वय (वर्षे)</string>
+
+    <string name="en_breed">Breed</string>
+    <string name="hi_breed">नस्ल</string>
+    <string name="mr_breed">जात</string>
+
+    <string name="en_health_vaccination">Health \u0026 Vaccination</string>
+    <string name="hi_health_vaccination">स्वास्थ्य और टीकाकरण</string>
+    <string name="mr_health_vaccination">आरोग्य आणि लसीकरण</string>
+
+    <string name="en_vaccinated">Vaccinated</string>
+    <string name="hi_vaccinated">टीका लगाया गया</string>
+    <string name="mr_vaccinated">लसीकरण झाले</string>
+
+    <string name="en_last_vaccination_date">Last Vaccination Date</string>
+    <string name="hi_last_vaccination_date">अंतिम टीकाकरण तिथि</string>
+    <string name="mr_last_vaccination_date">शेवटच्या लसीकरणाची तारीख</string>
+
+    <string name="en_create_pet_profile">Create Pet Profile</string>
+    <string name="hi_create_pet_profile">पेट प्रोफाइल बनाएं</string>
+    <string name="mr_create_pet_profile">पेट प्रोफाईल तयार करा</string>
+
+    <!-- Marketplace -->
+    <string name="en_sell_donate_item">Sell / Donate Item</string>
+    <string name="hi_sell_donate_item">वस्तु बेचें / दान करें</string>
+    <string name="mr_sell_donate_item">वस्तू विका / दान करा</string>
+
+    <string name="en_add_photos">Add Photos</string>
+    <string name="hi_add_photos">फोटो जोड़ें</string>
+    <string name="mr_add_photos">फोटो जोडा</string>
+
+    <string name="en_price_hint">Price (₹)</string>
+    <string name="hi_price_hint">कीमत (₹)</string>
+    <string name="mr_price_hint">किंमत (₹)</string>
+
+    <string name="en_category">Category</string>
+    <string name="hi_category">श्रेणी</string>
+    <string name="mr_category">श्रेणी</string>
+
+    <string name="en_mark_donation">Mark as Donation (Free)</string>
+    <string name="hi_mark_donation">दान के रूप में चिह्नित करें (नि:शुल्क)</string>
+    <string name="mr_mark_donation">दान म्हणून चिन्हांकित करा (मोफत)</string>
+
+    <string name="en_ad_title">Ad Title</string>
+    <string name="hi_ad_title">विज्ञापन का शीर्षक</string>
+    <string name="mr_ad_title">जाहिरातीचे शीर्षक</string>
+
+    <string name="en_describe_selling">Describe what you are selling</string>
+    <string name="hi_describe_selling">आप जो बेच रहे हैं उसका वर्णन करें</string>
+    <string name="mr_describe_selling">तुम्ही काय विकत आहात त्याचे वर्णन करा</string>
+
+    <string name="en_post_ad_now">Post Ad Now</string>
+    <string name="hi_post_ad_now">अभी विज्ञापन पोस्ट करें</string>
+    <string name="mr_post_ad_now">आता जाहिरात पोस्ट करा</string>
+
+    <string name="en_product_listed">Product listed successfully!</string>
+    <string name="hi_product_listed">उत्पाद सफलतापूर्वक सूचीबद्ध किया गया!</string>
+    <string name="mr_product_listed">उत्पादन यशस्वीरित्या सूचीबद्ध झाले!</string>
+
+    <string name="en_select_one_photo">Please select at least one photo</string>
+    <string name="hi_select_one_photo">कृपया कम से कम एक फोटो चुनें</string>
+    <string name="mr_select_one_photo">कृपया किमान एक फोटो निवडा</string>
+
+    <string name="en_title_required">Title is required</string>
+    <string name="hi_title_required">शीर्षक आवश्यक है</string>
+    <string name="mr_title_required">शीर्षक आवश्यक आहे</string>
+
+    <!-- Market Manage -->
+    <string name="en_marketplace_manager">Marketplace Manager</string>
+    <string name="hi_marketplace_manager">मार्केटप्लेस प्रबंधक</string>
+    <string name="mr_marketplace_manager">मार्केटप्लेस व्यवस्थापक</string>
+
+    <string name="en_inquiries">Inquiries</string>
+    <string name="hi_inquiries">पूछताछ</string>
+    <string name="mr_inquiries">चौकशी</string>
+
+    <string name="en_my_products">My Products</string>
+    <string name="hi_my_products">मेरे उत्पाद</string>
+    <string name="mr_my_products">माझी उत्पादने</string>
+
+    <!-- Product Details -->
+    <string name="en_claim_free">Claim for Free</string>
+    <string name="hi_claim_free">मुफ्त में प्राप्त करें</string>
+    <string name="mr_claim_free">मोफत मिळवा</string>
+
+    <string name="en_buy_now">Buy Now</string>
+    <string name="hi_buy_now">अभी खरीदें</string>
+    <string name="mr_buy_now">आता खरेदी करा</string>
+
+    <string name="en_cannot_buy_own">You cannot buy your own item</string>
+    <string name="hi_cannot_buy_own">आप अपनी ही वस्तु नहीं खरीद सकते</string>
+    <string name="mr_cannot_buy_own">तुम्ही तुमची स्वतःची वस्तू खरेदी करू शकत नाही</string>
+
+    <string name="en_confirm_interest">Confirm Interest</string>
+    <string name="hi_confirm_interest">रुचि की पुष्टि करें</string>
+    <string name="mr_confirm_interest">रस असल्याची पुष्टी करा</string>
+
+    <string name="en_confirm_action_msg">Are you sure you want to %s? We will notify the seller via chat.</string>
+    <string name="hi_confirm_action_msg">क्या आप वाकई %s चाहते हैं? हम विक्रेता को चैट के माध्यम से सूचित करेंगे।</string>
+    <string name="mr_confirm_action_msg">तुम्ही नक्की %s करू इच्छिता? आम्ही चॅटद्वारे विक्रेत्याला सूचित करू.</string>
+
+    <string name="en_claim_donation">claim this donation</string>
+    <string name="hi_claim_donation">इस दान का दावा करें</string>
+    <string name="mr_claim_donation">या दानाचा दावा करा</string>
+
+    <string name="en_buy_item">buy this item</string>
+    <string name="hi_buy_item">इस वस्तु को खरीदें</string>
+    <string name="mr_buy_item">ही वस्तू खरेदी करा</string>
+
+    <string name="en_interested_donation">Hi! I am interested in claiming your donation: %s</string>
+    <string name="hi_interested_donation">नमस्ते! मैं आपके दान का दावा करने में रुचि रखता हूं: %s</string>
+    <string name="mr_interested_donation">नमस्कार! मी तुमचे दान घेण्यास इच्छुक आहे: %s</string>
+
+    <string name="en_interested_buy">Hi! I want to buy your %s for %s. Is it available?</string>
+    <string name="hi_interested_buy">नमस्ते! मैं आपका %s, %s में खरीदना चाहता हूँ। क्या यह उपलब्ध है?</string>
+    <string name="mr_interested_buy">नमस्कार! मला तुमचे %s, %s मध्ये खरेदी करायचे आहे. ते उपलब्ध आहे का?</string>
+
+    <string name="en_interested_general">I\u0027m interested in your %s</string>
+    <string name="hi_interested_general">मुझे आपके %s में रुचि है</string>
+    <string name="mr_interested_general">मला तुमच्या %s मध्ये रस आहे</string>
+
+    <string name="en_cancel">Cancel</string>
+    <string name="hi_cancel">रद्द करें</string>
+    <string name="mr_cancel">रद्द करा</string>
+
+    <string name="en_cannot_chat_self">You cannot chat with yourself</string>
+    <string name="hi_cannot_chat_self">आप खुद से चैट नहीं कर सकते</string>
+    <string name="mr_cannot_chat_self">तुम्ही स्वतःशी चॅट करू शकत नाही</string>
+
+    <!-- Saved Posts -->
+    <string name="en_saved_posts">Saved Posts</string>
+    <string name="hi_saved_posts">सहेजे गए पोस्ट</string>
+    <string name="mr_saved_posts">जतन केलेले पोस्ट</string>
+
+    <string name="en_no_saved_posts">No saved posts yet</string>
+    <string name="hi_no_saved_posts">अभी तक कोई सहेजा गया पोस्ट नहीं है</string>
+    <string name="mr_no_saved_posts">अद्याप कोणतेही जतन केलेले पोस्ट नाहीत</string>
+
+    <string name="en_unsave_post">Unsave Post</string>
+    <string name="hi_unsave_post">अनसेव पोस्ट</string>
+    <string name="mr_unsave_post">अनसेव्ह पोस्ट</string>
+
+    <string name="en_removed_saved">Removed from saved</string>
+    <string name="hi_removed_saved">सहेजे गए से हटा दिया गया</string>
+    <string name="mr_removed_saved">जतन केलेल्यामधून काढले</string>
+
+    <string name="en_likes">%d likes</string>
+    <string name="hi_likes">%d लाइक</string>
+    <string name="mr_likes">%d लाईक्स</string>
+
+    <!-- Feed / Manage Posts -->
+    <string name="en_my_posts">My Posts</string>
+    <string name="hi_my_posts">मेरे पोस्ट</string>
+    <string name="mr_my_posts">माझे पोस्ट</string>
+
+    <string name="en_archived_posts">Archived Posts</string>
+    <string name="hi_archived_posts">संग्रहीत पोस्ट</string>
+    <string name="mr_archived_posts">संग्रहित पोस्ट</string>
+
+    <string name="en_archive">Archive</string>
+    <string name="hi_archive">संग्रह</string>
+    <string name="mr_archive">संग्रह</string>
+
+    <string name="en_unarchive">Unarchive</string>
+    <string name="hi_unarchive">अनारकाइव</string>
+    <string name="mr_unarchive">अनआर्काइव्ह</string>
+
+    <string name="en_report">Report</string>
+    <string name="hi_report">रिपोर्ट</string>
+    <string name="mr_report">रिपोर्ट</string>
+
+    <string name="en_just_now">JUST NOW</string>
+    <string name="hi_just_now">अभी</string>
+    <string name="mr_just_now">त्ताच</string>
+
+    <string name="en_days_ago">%d DAYS AGO</string>
+    <string name="hi_days_ago">%d दिन पहले</string>
+    <string name="mr_days_ago">%d दिवसांपूर्वी</string>
+
+    <string name="en_hours_ago">%d HOURS AGO</string>
+    <string name="hi_hours_ago">%d घंटे पहले</string>
+    <string name="mr_hours_ago">%d तासांपूर्वी</string>
+
+    <string name="en_minutes_ago">%d MINUTES AGO</string>
+    <string name="hi_minutes_ago">%d मिनट पहले</string>
+    <string name="mr_minutes_ago">%d मिनिटांपूर्वी</string>
+
+
+    <!-- Edit Product -->
+    <string name="en_edit_listing">Edit Listing</string>
+    <string name="hi_edit_listing">सूची संपादित करें</string>
+    <string name="mr_edit_listing">यादी संपादित करा</string>
+
+    <string name="en_update">Update</string>
+    <string name="hi_update">अपडेट करें</string>
+    <string name="mr_update">अपडेट करा</string>
+
+    <string name="en_change_photos">Change Photos</string>
+    <string name="hi_change_photos">फोटो बदलें</string>
+    <string name="mr_change_photos">फोटो बदला</string>
+
+    <string name="en_product_description">Product Description</string>
+    <string name="hi_product_description">उत्पाद विवरण</string>
+    <string name="mr_product_description">उत्पादन वर्णन</string>
+
+    <string name="en_delete_listing_perm">Delete this Listing Permanently</string>
+    <string name="hi_delete_listing_perm">इस सूची को स्थायी रूप से हटा दें</string>
+    <string name="mr_delete_listing_perm">ही यादी कायमची हटवा</string>
+
+    <string name="en_listing_updated">Listing updated!</string>
+    <string name="hi_listing_updated">सूची अपडेट हो गई!</string>
+    <string name="mr_listing_updated">यादी अपडेट झाली!</string>
+
+    <string name="en_delete_listing">Delete Listing</string>
+    <string name="hi_delete_listing">सूची हटा दें</string>
+    <string name="mr_delete_listing">यादी हटवा</string>
+
+    <string name="en_delete_confirm_msg">This will permanently remove your ad. Continue?</string>
+    <string name="hi_delete_confirm_msg">यह आपके विज्ञापन को स्थायी रूप से हटा देगा। जारी रखें?</string>
+    <string name="mr_delete_confirm_msg">यामुळे तुमची जाहिरात कायमची काढून टाकली जाईल. पुढे चालू ठेवायचे?</string>
+
+    <string name="en_listing_deleted">Listing deleted</string>
+    <string name="hi_listing_deleted">सूची हटा दी गई</string>
+    <string name="mr_listing_deleted">यादी हटवली</string>
+
+    <string name="en_delete">Delete</string>
+    <string name="hi_delete">हटाएं</string>
+    <string name="mr_delete">हटवा</string>
+
+    <!-- Wishlist -->
+    <string name="en_my_wishlist">My Wishlist</string>
+    <string name="hi_my_wishlist">मेरी विशलिस्ट</string>
+    <string name="mr_my_wishlist">माझी विशलिस्ट</string>
+
+    <string name="en_wishlist_empty">Your wishlist is empty</string>
+    <string name="hi_wishlist_empty">आपकी विशलिस्ट खाली है</string>
+    <string name="mr_wishlist_empty">तुमची विशलिस्ट रिकामी आहे</string>
+
+    <string name="en_removed_wishlist">Removed from Wishlist</string>
+    <string name="hi_removed_wishlist">विशलिस्ट से हटा दिया गया</string>
+    <string name="mr_removed_wishlist">विशलिस्टमधून काढले</string>
+
+
+    <!-- User Profile Screen -->
+    <string name="en_posts">Posts</string>
+    <string name="hi_posts">पोस्ट</string>
+    <string name="mr_posts">पोस्ट</string>
+
+    <string name="en_followers">Followers</string>
+    <string name="hi_followers">फ़ॉलोअर्स</string>
+    <string name="mr_followers">फॉलोअर्स</string>
+
+    <string name="en_following">Following</string>
+    <string name="hi_following">फ़ॉलोइंग</string>
+    <string name="mr_following">फॉलोइंग</string>
+
+    <string name="en_follow">Follow</string>
+    <string name="hi_follow">फ़ॉलो करें</string>
+    <string name="mr_follow">फॉलो करा</string>
+
+    <string name="en_message">Message</string>
+    <string name="hi_message">संदेश</string>
+    <string name="mr_message">संदेश</string>
+
+    <string name="en_default_bio">Pet Lover 🐾</string>
+    <string name="hi_default_bio">पेट लवर 🐾</string>
+    <string name="mr_default_bio">पेट लवर 🐾</string>
+
+    <!-- Fragment Market -->
+    <string name="en_marketplace">Marketplace</string>
+    <string name="hi_marketplace">मार्केटप्लेस</string>
+    <string name="mr_marketplace">मार्केटप्लेस</string>
+
+    <string name="en_all">All</string>
+    <string name="hi_all">सभी</string>
+    <string name="mr_all">सर्व</string>
+
+    <string name="en_accessories">Accessories</string>
+    <string name="hi_accessories">एक्सेसरीज</string>
+    <string name="mr_accessories">अॅक्सेसरीज</string>
+
+    <string name="en_donate">Donate</string>
+    <string name="hi_donate">दान</string>
+    <string name="mr_donate">दान</string>
+
+    <string name="en_adoption">Adoption</string>
+    <string name="hi_adoption">गोद लेना</string>
+    <string name="mr_adoption">दत्तक</string>
+
+    <string name="en_toys">Toys</string>
+    <string name="hi_toys">खिलौने</string>
+    <string name="mr_toys">खेळणी</string>
+
+    <string name="en_loading_user">Loading user session...</string>
+    <string name="hi_loading_user">उपयोगकर्ता सत्र लोड हो रहा है...</string>
+    <string name="mr_loading_user">वापरकर्ता सत्र लोड होत आहे...</string>
+
+    <!-- Fragment Profile -->
+    <string name="en_logout">Logout</string>
+    <string name="hi_logout">लॉग आउट</string>
+    <string name="mr_logout">लॉग आउट</string>
+
+    <string name="en_no_archived_posts">No archived posts</string>
+    <string name="hi_no_archived_posts">कोई संग्रहीत पोस्ट नहीं</string>
+    <string name="mr_no_archived_posts">कोणतेही संग्रहित पोस्ट नाहीत</string>
+
+    <!-- My Products -->
+    <string name="en_no_products">No products listed yet</string>
+    <string name="hi_no_products">अभी तक कोई उत्पाद सूचीबद्ध नहीं है</string>
+    <string name="mr_no_products">अद्याप कोणतीही उत्पादने सूचीबद्ध केलेली नाहीत</string>
+
+    <string name="en_failed_load_products">Failed to load products</string>
+    <string name="hi_failed_load_products">उत्पाद लोड करने में विफल</string>
+    <string name="mr_failed_load_products">उत्पादने लोड करण्यात अयशस्वी</string>
+
+    <string name="en_marked_sold">Marked as SOLD</string>
+    <string name="hi_marked_sold">बेचा गया के रूप में चिह्नित किया गया</string>
+    <string name="mr_marked_sold">विकले म्हणून चिन्हांकित केले</string>
+
+    <string name="en_failed">Failed: %s</string>
+    <string name="hi_failed">विफल: %s</string>
+    <string name="mr_failed">अयशस्वी: %s</string>
+
+    <string name="en_delete_ad">Delete Ad</string>
+    <string name="hi_delete_ad">विज्ञापन हटाएं</string>
+    <string name="mr_delete_ad">जाहिरात हटवा</string>
+
+    <string name="en_delete_ad_msg">Are you sure you want to remove this listing? This action cannot be undone.</string>
+    <string name="hi_delete_ad_msg">क्या आप वाकई इस सूची को हटाना चाहते हैं? यह क्रिया पूर्ववत नहीं की जा सकती।</string>
+    <string name="mr_delete_ad_msg">तुम्ही नक्की ही यादी काढू इच्छिता? ही क्रिया पूर्ववत केली जाऊ शकत नाही.</string>
+
+    <string name="en_product_removed">Product removed successfully</string>
+    <string name="hi_product_removed">उत्पाद सफलतापूर्वक हटा दिया गया</string>
+    <string name="mr_product_removed">उत्पादन यशस्वीरित्या काढले गेले</string>
+
+
+    <!-- Chat screen -->
+
+    <string name="en_user_name">User Name</string>
+    <string name="hi_user_name">उपयोगकर्ता नाम</string>
+    <string name="mr_user_name">वापरकर्त्याचे नाव</string>
+
+    <string name="en_online">Online</string>
+    <string name="hi_online">ऑनलाइन</string>
+    <string name="mr_online">ऑनलाइन</string>
+
+    <string name="en_type_message">Type a message...</string>
+    <string name="hi_type_message">संदेश टाइप करें...</string>
+    <string name="mr_type_message">संदेश टाइप करा...</string>
+
+    <!-- New Chat screen -->
+
+    <string name="en_new_chat">New Chat</string>
+    <string name="hi_new_chat">नई चैट</string>
+    <string name="mr_new_chat">नवीन चॅट</string>
+
+    <string name="en_search_pet_owners">Search users or vets...</string>
+    <string name="hi_search_pet_owners">यूज़र्स या वेट्स खोजें...</string>
+    <string name="mr_search_pet_owners">वापरकर्ते किंवा वेट्स शोधा...</string>
+
+    <!-- Recent chats screen -->
+
+    <string name="en_chats">Chats</string>
+    <string name="hi_chats">चैट्स</string>
+    <string name="mr_chats">चॅट्स</string>
+
+    <string name="en_search_chats">Search chats...</string>
+    <string name="hi_search_chats">चैट खोजें...</string>
+    <string name="mr_search_chats">चॅट शोधा...</string>
+
+    <!-- Add Post -->
+
+    <string name="en_create_post">Create Post</string>
+    <string name="hi_create_post">पोस्ट बनाएं</string>
+    <string name="mr_create_post">पोस्ट तयार करा</string>
+
+    <string name="en_post">Post</string>
+    <string name="hi_post">पोस्ट</string>
+    <string name="mr_post">पोस्ट</string>
+
+    <string name="en_select_photos">Select Photos from Gallery</string>
+    <string name="hi_select_photos">गैलरी से फोटो चुनें</string>
+    <string name="mr_select_photos">गॅलरीतून फोटो निवडा</string>
+
+    <string name="en_write_caption">Write a caption...</string>
+    <string name="hi_write_caption">कैप्शन लिखें...</string>
+    <string name="mr_write_caption">कॅप्शन लिहा...</string>
+
+    <string name="en_add_location">Add Location</string>
+    <string name="hi_add_location">लोकेशन जोड़ें</string>
+    <string name="mr_add_location">स्थान जोडा</string>
+
+    <string name="en_long_press_delete">Long press to delete this image</string>
+    <string name="hi_long_press_delete">इस छवि को हटाने के लिए लंबे समय तक दबाएं</string>
+    <string name="mr_long_press_delete">ही प्रतिमा हटवण्यासाठी लांब दाबा</string>
+
+    <string name="en_select_one_image">Please select at least one image</string>
+    <string name="hi_select_one_image">कृपया कम से कम एक छवि चुनें</string>
+    <string name="mr_select_one_image">कृपया किमान एक प्रतिमा निवडा</string>
+
+    <string name="en_select_pet_photos">Select Pet Photos</string>
+    <string name="hi_select_pet_photos">पेट फोटो चुनें</string>
+    <string name="mr_select_pet_photos">पेट फोटो निवडा</string>
+
+    <string name="en_uploading">Uploading...</string>
+    <string name="hi_uploading">अपलोड हो रहा है...</string>
+    <string name="mr_uploading">अपलोड सुरू आहे...</string>
+
+    <string name="en_upload_failed">Upload failed</string>
+    <string name="hi_upload_failed">अपलोड विफल</string>
+    <string name="mr_upload_failed">अपलोड अयशस्वी</string>
+
+    <string name="en_post_success">Post shared successfully!</string>
+    <string name="hi_post_success">पोस्ट सफलतापूर्वक साझा की गई!</string>
+    <string name="mr_post_success">पोस्ट यशस्वीरित्या शेअर केली!</string>
+
+    <string name="en_firebase_error">Firebase error</string>
+    <string name="hi_firebase_error">फायरबेस त्रुटि</string>
+    <string name="mr_firebase_error">फायरबेस त्रुटी</string>
+
+    <!-- Apply -->
+    <string name="en_apply">Apply</string>
+    <string name="hi_apply">लागू करें</string>
+    <string name="mr_apply">लागू करा</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <!-- Cancel -->
+    <!--    <string name="en_cancel">Cancel</string>-->
+    <!--    <string name="hi_cancel">रद्द करें</string>-->
+    <!--    <string name="mr_cancel">रद्द करा</string>-->
+
+</resources>

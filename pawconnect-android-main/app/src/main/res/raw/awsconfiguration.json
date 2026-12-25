@@ -1,0 +1,21 @@
+{
+  "UserAgent": "aws-sdk-android",
+  "Version": "1.0",
+
+  "CredentialsProvider": {
+    "CognitoIdentity": {
+      "Default": {
+        "PoolId": "ap-south-1:b377f636-f881-4fbe-87e1-a694e8c4b24e",
+        "Region": "ap-south-1"
+      }
+    }
+  },
+
+  "CognitoUserPool": {
+    "Default": {
+      "PoolId": "ap-south-1_KmYd1rlhk",
+      "AppClientId": "nc99t83otiqu5dbbtp5ti06a3",
+      "Region": "ap-south-1"
+    }
+  }
+}
